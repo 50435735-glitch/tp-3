@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FootStats</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>FUTBOL ESTADISTICAS</h1>
+        <p>Estadísticas de jugadores de fútbol</p>
+    </header>
+
+    <main>
+
+        <section class="filtros">
+
+            <label for="liga">Liga:</label>
+
+            <select id="liga">
+                <option value="39">Premier League</option>
+                <option value="140">La Liga</option>
+                <option value="135">Serie A</option>
+                <option value="78">Bundesliga</option>
+                <option value="61">Ligue 1</option>
+                <option value="128">Liga Argentina</option>
+            </select>
+
+            <label for="temporada">Temporada:</label>
+
+            <input type="number" id="temporada" value="2026">
+
+            <button type="button" id="btnBuscar">Buscar jugadores</button>
+
+        </section>
+
+        <section class="busqueda">
+
+            <label for="buscador">Buscar jugador:</label>
+
+            <input
+                type="search"
+                id="buscador"
+                placeholder="Nombre o equipo..."
+                disabled
+            >
+
+        </section>
+
+        <p id="mensaje">Elegí una liga y presioná Buscar jugadores.</p>
+
+        <section id="jugadores" class="jugadores" aria-label="Lista de jugadores">
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>FUTBOL ESTADISTICAS - 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

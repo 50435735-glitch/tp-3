@@ -1,0 +1,155 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    color: #222222;
+}
+
+header {
+    background-color: #174d35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+main {
+    width: 85%;
+    margin: 30px auto;
+}
+
+.filtros {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #278653;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #17643b;
+}
+
+button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+.busqueda {
+    margin-bottom: 20px;
+}
+
+.busqueda input {
+    width: 250px;
+    margin-left: 10px;
+}
+
+#mensaje {
+    margin: 20px 0;
+}
+
+.jugadores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px #cccccc;
+}
+
+.foto {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.nombre {
+    font-size: 19px;
+}
+
+.equipo {
+    color: #278653;
+}
+
+.posicion {
+    color: gray;
+}
+
+.estadisticas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.stat {
+    background-color: #eeeeee;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.stat span {
+    display: block;
+    font-size: 13px;
+    color: gray;
+}
+
+.stat strong {
+    font-size: 20px;
+}
+
+footer {
+    background-color: #174d35;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+
+    main {
+        width: 90%;
+    }
+
+    .filtros {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filtros input,
+    .filtros select,
+    .filtros button {
+        width: 100%;
+    }
+
+    .busqueda input {
+        width: 90%;
+        margin: 10px 0;
+    }
+
+}
